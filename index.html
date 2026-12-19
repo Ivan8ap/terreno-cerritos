@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terreno en venta en Cerritos, BCS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf9f6;--paper:#ffffff;--ink:#16201f;--mute:#5d6766;--line:#e4e1da;--deep:#0f3436;--accent:#2f7d78}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,50px)}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+html[lang=es] .en,html[lang=en] .es{display:none}
+.eyebrow{display:block;font:500 11px/1 Inter,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.rule{width:44px;height:1px;background:var(--accent);margin:22px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:0 28px;font:500 12px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:background .25s,color .25s}
+.btn svg{flex:none}
+.btn.solid{background:var(--deep);border-color:var(--deep);color:#fff}
+.btn.solid:hover{background:#174749}
+.btn.line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.light{color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.light:hover{background:#fff;color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+section{scroll-margin-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:absolute;top:0;left:0;right:0;z-index:3}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;color:#fff}
+.brand{font:500 11px Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase}
+.lang{display:flex;gap:2px;font:500 12px Inter,sans-serif;letter-spacing:.15em}
+.lang button{min-height:44px;min-width:44px;border:0;background:none;color:rgba(255,255,255,.6);font:inherit;letter-spacing:inherit;cursor:pointer}
+.lang button[aria-pressed=true]{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.hero{position:relative;height:min(90vh,880px);min-height:480px;display:flex;align-items:flex-end;color:#fff;background:#0f3436}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,21,.42) 0%,rgba(8,20,21,0) 18%,rgba(8,20,21,0) 66%,rgba(8,20,21,.72) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 32px}
+.hero .eyebrow{color:rgba(255,255,255,.85);font-size:10px;margin-bottom:10px}
+.hero h1{font-size:clamp(26px,3.6vw,42px);max-width:22ch;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hero .sub{margin:6px 0 0;font-size:13px;letter-spacing:.04em;opacity:.85}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+.price{font:400 clamp(22px,2.6vw,30px) 'Playfair Display',Georgia,serif;letter-spacing:.01em;font-variant-numeric:lining-nums}
+.price small{font:500 11px Inter,sans-serif;letter-spacing:.2em;margin-left:6px;opacity:.8}
+.hero .btn{min-height:42px;padding:0 20px;font-size:11px}
+@media (max-width:720px){.hero{height:78vh}.hero .sub{display:none}}
+</style>
+<header class="hero">
+  <img src="fotos/vista-mar.jpg" alt="Vista aérea del terreno marcado con el mar al fondo">
+  <div class="top"><div class="wrap">
+    <span class="brand">Cerritos · B.C.S.</span>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" id="b-es" data-l="es">ES</button><button type="button" id="b-en" data-l="en">EN</button>
+    </div>
+  </div></div>
+  <div class="wrap">
+    <div>
+    <span class="eyebrow"><span class="es">Terreno en venta · Trato directo</span><span class="en">Lot for sale · Direct from owner</span></span>
+    <h1><span class="es">Dos mil metros frente al Pacífico</span><span class="en">Two thousand square meters facing the Pacific</span></h1>
+    <p class="sub"><span class="es">Cerritos, El Pescadero · Baja California Sur, México</span><span class="en">Cerritos, El Pescadero · Baja California Sur, Mexico</span></p>
+    </div>
+    <div class="hrow">
+      <div class="price">$190,000<small>USD</small></div>
+      <a class="btn light" href="#contacto"><span class="es">Agendar visita</span><span class="en">Book a visit</span></a>
+    </div>
+  </div>
+</header>
+
+<style>
+.facts{background:var(--paper);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:34px 20px;text-align:center;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0}
+.fact b{display:block;font:400 24px/1.3 'Playfair Display',Georgia,serif;font-variant-numeric:lining-nums;color:var(--ink)}
+.fact span{display:block;margin-top:6px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+@media (max-width:720px){.facts .wrap{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:0}.fact:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="facts" aria-label="Datos clave / Key facts">
+  <div class="wrap">
+    <div class="fact"><b>2,000 m²</b><span>21,528 sq ft</span></div>
+    <div class="fact"><b>$190,000</b><span>USD</span></div>
+    <div class="fact"><b><span class="es">Vista al mar</span><span class="en">Ocean view</span></b><span><span class="es">Océano Pacífico</span><span class="en">Pacific Ocean</span></span></div>
+    <div class="fact"><b><span class="es">Sin comisiones</span><span class="en">No agents</span></b><span><span class="es">Trato directo</span><span class="en">Direct sale</span></span></div>
+  </div>
+</section>
+
+<style>
+.gal{padding:96px 0 72px}
+.gal .wrap{max-width:1380px}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.ghead p{margin:12px 0 0;color:var(--mute)}
+.nav{display:flex;gap:10px}
+.nav button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer;transition:border-color .2s}
+.nav button:hover{border-color:var(--ink)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin;outline:none;-webkit-tap-highlight-color:transparent}
+.track:focus,.track:focus-visible{outline:none}
+.slide img,.thumbs button,.nav button{-webkit-tap-highlight-color:transparent}
+.thumbs button:focus:not(:focus-visible),.nav button:focus:not(:focus-visible){outline:none}
+.slide{flex:0 0 min(96%,1240px);scroll-snap-align:center;margin:0}
+.slide img{width:100%;aspect-ratio:3/2;max-height:82vh;object-fit:cover;display:block;background:#ece8e0;cursor:zoom-in}
+.slide figcaption{margin-top:12px;font-size:13px;letter-spacing:.04em;color:var(--mute)}
+.thumbs{display:flex;gap:10px;margin-top:18px;overflow-x:auto}
+.thumbs button{flex:0 0 120px;padding:0;border:0;cursor:pointer;background:none;opacity:.5;transition:opacity .2s;border-bottom:2px solid transparent;padding-bottom:6px}
+.thumbs button[aria-current=true]{opacity:1;border-bottom-color:var(--accent)}
+.thumbs img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(10,16,16,.97);color:#fff}
+.lb::backdrop{background:rgba(10,16,16,.97)}
+.lb[open]{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.lb img{max-width:96vw;max-height:84dvh;object-fit:contain;display:block}
+.lb p{margin:16px 16px 0;font-size:14px;letter-spacing:.04em;opacity:.8;text-align:center}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.lb .x{top:16px;right:16px}
+.lb .lp{left:16px;top:50%;transform:translateY(-50%)}
+.lb .ln{right:16px;top:50%;transform:translateY(-50%)}
+.lb .cnt{position:absolute;top:30px;left:24px;font-size:12px;letter-spacing:.2em;opacity:.7}
+</style>
+<section class="gal" id="galeria">
+  <div class="wrap">
+    <div class="ghead">
+      <div><span class="eyebrow"><span class="es">Galería</span><span class="en">Gallery</span></span>
+      <h2><span class="es">El terreno desde el aire</span><span class="en">The lot from above</span></h2>
+      <p><span class="es">El terreno está marcado en cada foto. Toca una imagen para verla en grande.</span><span class="en">The lot is outlined in every photo. Tap an image to enlarge it.</span></p></div>
+      <div class="nav"><button type="button" id="prev" aria-label="Foto anterior / Previous photo">‹</button><button type="button" id="next" aria-label="Foto siguiente / Next photo">›</button></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Galería / Gallery"></div>
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+</section>
+<dialog class="lb" id="lb" aria-label="Foto ampliada / Enlarged photo">
+  <span class="cnt" id="lbc"></span>
+  <button type="button" class="x" id="lbx" aria-label="Cerrar / Close">×</button>
+  <button type="button" class="lp" id="lbp" aria-label="Foto anterior / Previous photo">‹</button>
+  <img id="lbi" alt="">
+  <p id="lbt"></p>
+  <button type="button" class="ln" id="lbn" aria-label="Foto siguiente / Next photo">›</button>
+</dialog>
+
+<style>
+.info{padding:24px 0 64px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:64px}
+.info h3{font-size:32px;margin-bottom:8px}
+.info dl{margin:0}
+.info dl div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info dt{color:var(--mute);font-size:14px}
+.info dd{margin:0;font-weight:400;text-align:end;font-size:15px}
+.note{font-size:12px;color:var(--mute);margin-top:14px;letter-spacing:.03em}
+</style>
+<section class="info" id="datos">
+  <div class="wrap cols">
+    <div>
+      <span class="eyebrow"><span class="es">Ficha</span><span class="en">Details</span></span>
+      <h3><span class="es">Datos del terreno</span><span class="en">About the lot</span></h3>
+      <dl>
+        <div><dt><span class="es">Superficie</span><span class="en">Lot size</span></dt><dd>2,000 m² · 21,528 sq ft</dd></div>
+        <div><dt><span class="es">Precio</span><span class="en">Price</span></dt><dd>$190,000 USD</dd></div>
+        <div><dt><span class="es">Ubicación</span><span class="en">Location</span></dt><dd>Cerritos, El Pescadero, B.C.S.</dd></div>
+        <div><dt><span class="es">Vista</span><span class="en">View</span></dt><dd><span class="es">Mar y montaña</span><span class="en">Ocean and mountains</span></dd></div>
+        <div><dt><span class="es">Acceso</span><span class="en">Access</span></dt><dd><span class="es">Por la calle principal</span><span class="en">From the main road</span></dd></div>
+        <div><dt><span class="es">Entorno</span><span class="en">Surroundings</span></dt><dd><span class="es">Zona residencial consolidada</span><span class="en">Established residential area</span></dd></div>
+        <div><dt><span class="es">Venta</span><span class="en">Sale</span></dt><dd><span class="es">Directa del propietario</span><span class="en">Directly from the owner</span></dd></div>
+      </dl>
+    </div>
+    <div>
+      <span class="eyebrow"><span class="es">Alrededores</span><span class="en">Nearby</span></span>
+      <h3><span class="es">La zona</span><span class="en">The area</span></h3>
+      <dl>
+        <div><dt><span class="es">Playa Cerritos</span><span class="en">Cerritos Beach</span></dt><dd><span class="es">Reconocida por el surf</span><span class="en">Known for surfing</span></dd></div>
+        <div><dt>El Pescadero</dt><dd><span class="es">A unos minutos</span><span class="en">A few minutes away</span></dd></div>
+        <div><dt>Todos Santos</dt><dd><span class="es">Aprox. 15 min</span><span class="en">Approx. 15 min</span></dd></div>
+        <div><dt><span class="es">Aeropuerto Los Cabos</span><span class="en">Los Cabos Airport</span></dt><dd><span class="es">Aprox. 1 h</span><span class="en">Approx. 1 hr</span></dd></div>
+        <div><dt>La Paz</dt><dd><span class="es">Aprox. 1 h</span><span class="en">Approx. 1 hr</span></dd></div>
+      </dl>
+      <p class="note"><span class="es">Tiempos aproximados en auto.</span><span class="en">Approximate driving times.</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.loc{padding:0 0 64px}
+.mapcard{display:flex;align-items:center;gap:20px;max-width:640px;background:var(--paper);border:1px solid var(--line);padding:14px 20px 14px 14px;transition:border-color .2s}
+.mapcard:hover{border-color:var(--accent)}
+.mapart{position:relative;flex:0 0 92px;height:92px;background:#eef1ee;color:var(--accent);overflow:hidden}
+.mapart svg.topo{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--deep);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 7px rgba(15,52,54,.12)}
+.mapcopy{flex:1}
+.mapcopy .eyebrow{margin-bottom:6px;font-size:10px}
+.mapcopy .addr{font:500 20px/1.25 'Cormorant Garamond',serif;color:var(--ink)}
+.mapcopy .go{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font:500 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+</style>
+<section class="loc" id="ubicacion">
+  <div class="wrap">
+    <a class="mapcard" href="https://maps.app.goo.gl/Tqc6pUUKpu7SW8Wy9" target="_blank" rel="noopener" style="text-decoration:none;color:inherit" aria-label="Abrir la ubicación del terreno en Google Maps / Open the lot's location in Google Maps">
+      <div class="mapart" aria-hidden="true">
+        <svg class="topo" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width=".6">
+          <g opacity=".35"><path d="M-5 18 C 20 10, 40 26, 60 18 S 90 10, 105 16"/><path d="M-5 38 C 22 30, 42 46, 62 38 S 92 30, 105 36"/><path d="M-5 60 C 24 52, 44 68, 64 60 S 94 52, 105 58"/><path d="M-5 82 C 26 74, 46 90, 66 82 S 96 74, 105 80"/></g>
+          <path d="M8 -5 L 40 105" stroke="#0f3436" stroke-width="1.2" opacity=".35"/>
+        </svg>
+        <span class="pin"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      </div>
+      <div class="mapcopy">
+        <span class="eyebrow"><span class="es">Ubicación</span><span class="en">Location</span></span>
+        <div class="addr">Cerritos, El Pescadero, B.C.S.</div>
+        <span class="go"><span class="es">Ver en Google Maps</span><span class="en">View on Google Maps</span> <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--deep);color:#fff;padding:48px 0}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 40px}
+.cta .eyebrow{color:#8fc9c3;margin-bottom:8px;font-size:10px}
+.cta h2{font-size:clamp(26px,3vw,34px)}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.contact .num{display:block;font:400 24px/1.3 'Playfair Display',Georgia,serif;letter-spacing:.03em;font-variant-numeric:lining-nums;text-decoration:none;color:#fff}
+.contact .who{display:block;font-size:12px;opacity:.65;margin-top:2px}
+.contact .btn{min-height:44px;padding:0 22px;font-size:11px;background:#fff;color:var(--deep);border-color:#fff}
+.contact .btn:hover{background:transparent;color:#fff}
+@media (max-width:720px){.cta{padding:40px 0}.contact,.contact .btn{width:100%}}
+footer{padding:28px 0;font-size:12px;letter-spacing:.04em;color:var(--mute);text-align:center;line-height:1.8}
+</style>
+<section class="cta" id="contacto">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="es">Contacto · WhatsApp</span><span class="en">Contact · WhatsApp</span></span>
+      <h2><span class="es">Agenda una visita</span><span class="en">Book a visit</span></h2>
+    </div>
+    <div class="contact">
+      <div>
+        <a class="num" href="https://wa.me/526123488832" target="_blank" rel="noopener">+52 612 348 8832</a>
+        <span class="who"><span class="es">Atención directa del propietario</span><span class="en">Answered directly by the owner</span></span>
+      </div>
+      <a class="btn" href="https://wa.me/526123488832?text=Hola%2C%20me%20interesa%20el%20terreno%20de%202%2C000%20m%C2%B2%20en%20Cerritos" target="_blank" rel="noopener">
+        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <span class="es">Escribir por WhatsApp</span><span class="en">Message on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+<footer><span class="es">Terreno en venta · Cerritos, Baja California Sur · Trato directo con el propietario<br>Precio en dólares estadounidenses. Información sujeta a cambios sin previo aviso.</span><span class="en">Lot for sale · Cerritos, Baja California Sur · Direct from owner<br>Price in US dollars. Information subject to change without notice.</span></footer>
+
+<script>
+{
+const fotos=[
+ ["vista-mar.jpg","Vista hacia el mar y la calle principal","Looking toward the ocean and the main road"],
+ ["vista-zona.jpg","Vista aérea con la zona residencial","Aerial view with the residential area"],
+ ["vista-aerea.jpg","El terreno y las calles de acceso","The lot and its access roads"],
+ ["vista-sur.jpg","Vista desde el frente del terreno","View from the front of the lot"],
+ ["vista-cenital.jpg","Vista desde arriba del terreno","Overhead view of the lot"]];
+const track=document.getElementById('track'),thumbs=document.getElementById('thumbs');
+track.innerHTML=fotos.map((f,i)=>`<figure class="slide" id="s${i}"><img src="fotos/${f[0]}" loading="${i?'lazy':'eager'}" alt="${f[1]}"><figcaption><span class="es">${f[1]}</span><span class="en">${f[2]}</span></figcaption></figure>`).join('');
+thumbs.innerHTML=fotos.map((f,i)=>`<button type="button" data-i="${i}" aria-label="Foto ${i+1}"><img src="fotos/${f[0]}" loading="lazy" alt=""></button>`).join('');
+let cur=0;
+const go=i=>{cur=(i+fotos.length)%fotos.length;document.getElementById('s'+cur).scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})};
+const mark=()=>thumbs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===cur));
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+thumbs.onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&x.intersectionRatio>.6){cur=+x.target.id.slice(1);mark()}}),{root:track,threshold:[.6]});
+track.querySelectorAll('.slide').forEach(s=>io.observe(s));mark();
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt'),lbc=document.getElementById('lbc');
+let li=0;
+const show=i=>{li=(i+fotos.length)%fotos.length;const f=fotos[li],en=document.documentElement.lang==='en';lbi.src='fotos/'+f[0];lbi.alt=en?f[2]:f[1];lbt.textContent=en?f[2]:f[1];lbc.textContent=(li+1)+' / '+fotos.length};
+const openLb=i=>{show(i);if(lb.showModal)lb.showModal();else lb.setAttribute('open','')};
+const closeLb=()=>{if(lb.close)lb.close();else lb.removeAttribute('open');go(li)};
+track.addEventListener('click',e=>{const s=e.target.closest('.slide');if(s&&e.target.tagName==='IMG')openLb(+s.id.slice(1))});
+document.getElementById('lbx').onclick=closeLb;
+document.getElementById('lbp').onclick=()=>show(li-1);
+document.getElementById('lbn').onclick=()=>show(li+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(li+1);if(e.key==='ArrowLeft')show(li-1)});
+lb.addEventListener('cancel',e=>{e.preventDefault();closeLb()});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(li+(d<0?1:-1));tx=null});
+const setLang=l=>{document.documentElement.lang=l;document.getElementById('b-es').setAttribute('aria-pressed',l==='es');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.title=l==='en'?'Lot for sale in Cerritos, BCS':'Terreno en venta en Cerritos, BCS'};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{setLang(b.dataset.l);history.replaceState(null,'',b.dataset.l==='en'?'#en':'#es')});
+const fromHash=()=>setLang(location.hash==='#en'?'en':'es');
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
+</body>
+</html>
